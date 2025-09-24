@@ -1,0 +1,12 @@
+[versions]
+agp = "8.13.0"
+googleGmsGoogleServices = "4.4.2" // <-- Asegúrate que esta línea exista
+junit = "4.13.2"
+// ...otras versiones...
+
+[libraries]
+// ...tus librerías...
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+google-gms-google-services = { id = "com.google.gms.google-services", version.ref = "googleGmsGoogleServices" } // <-- Y esta
